@@ -1,0 +1,349 @@
+@keyframes Animation1 {
+    0% {scale: 0.9; opacity: 30%;}
+
+    60% {scale: 1.1;}
+
+    100% {scale: 1; opacity: 100%;}
+}
+
+.Container {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+width: 100%;
+align-items: center;
+font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.Main {
+    margin-top: 60px;
+    flex: 1;
+    width: 90%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.itemContainer {
+    width: 100%;
+    height: 300px;
+    margin-bottom: 18px;
+    background-color: #9b9a9a26;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.252);
+    display: flex;
+    justify-content: space-between;
+    border-radius: 6px;
+    transition-duration: 0.2s;
+    animation-name: Animation1;
+    animation-duration: 0.3s;
+    border: 1px rgba(0, 0, 0, 0.2);
+    border-style: ridge;
+}
+.itemContainer:hover {
+    scale: 1.01;
+    box-shadow: 2px 2px 20px rgba(0, 0, 0, 0.378);
+}
+.mainTitle {
+    margin: 20px 0px;
+    font-size: 70px;
+    background-color: #e11515;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    animation-name: Animation1;
+    animation-duration: 0.3s;
+    
+}
+.imageContainer {
+    width: 26%;
+    height: 100%;
+    transition-duration: 0.2s;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.142);
+}
+.Image {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    cursor: zoom-in;
+    border-radius: 6px;
+}
+.imageContainer:hover{
+    scale: 1.02;
+    opacity: 0.9;
+}
+.textContainer{
+    width: 73%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.deleteButton {
+    width: 100px;
+    height: 100px;
+    border: none;
+    background-color: #f6f6f626; 
+    cursor: pointer;  
+    
+}
+
+.deleteIcon {
+    fill: rgba(195, 2, 2, 0.745);
+    border-radius: 50%;
+    transition-duration: 0.1s ;
+}
+.buttonContainer {
+    height: 100%;
+    width: 100px;
+    display: flex;
+    align-items: end;
+}
+.deleteIcon:hover {
+    scale: 1.1;
+    opacity: 0.90;
+}
+.titleContainer {
+    font-size: 25px;
+    
+}
+
+.finalContainer {
+    width: 50%;
+    height: 160px;
+    margin: 30px 0px;
+    display: flex;
+    background-color: #C62828;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 6px;
+    animation-name: Animation1;
+    animation-duration: 0.3s;
+    
+}
+.totalPriceStyle {
+    font-size: 50px;
+    color: white;
+    font-weight: bolder;
+}
+
+.purchaseButtonStyle {
+    background-color: black;
+    border-radius: 6px;
+    color: white;
+    height: 65px;
+    font-size: 22px;
+    border: none;
+    font-weight: bolder;
+    transition-duration: 0.1s;
+    cursor: pointer;
+}
+.purchaseButtonStyle:hover {
+    background-color: rgb(32, 32, 32);
+    
+    scale: 1.05;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.712);
+
+}
+
+
+.emptyStyle{
+    font-size: 35px;
+}
+
+
+
+@media only screen and ( min-width: 360px) and ( max-width: 500px){
+.itemContainer {
+    height: 140px;  
+}
+
+.imageContainer {
+    width: 37%;
+
+}
+.titleContainer {
+    font-size: 15px;
+}
+.deleteButton {
+    width: 50px;
+    height: 50px;   
+}
+.buttonContainer {
+    width: 50px;
+}
+.mainTitle {
+    font-size: 31px;   
+}
+.finalContainer {
+    width: 80%;
+    height: 100px;
+    margin: 20px 0px;
+}
+.totalPriceStyle {
+    font-size: 28px;
+}
+
+.purchaseButtonStyle {
+    height: 45px;
+    font-size: 18px;
+}
+
+}
+
+@media only screen and ( min-width: 501px) and ( max-width: 700px){
+.itemContainer {
+    height: 170px;  
+}
+
+.imageContainer {
+    width: 30%;
+
+}
+.titleContainer {
+    font-size: 22px;
+}
+.deleteButton {
+    width: 70px;
+    height: 70px;   
+}
+.buttonContainer {
+    width: 70px;
+}
+.mainTitle {
+    font-size: 40px;   
+}
+.finalContainer {
+    width: 65%;
+    height: 110px;
+    margin: 20px 0px;
+}
+.totalPriceStyle {
+    font-size: 32px;
+}
+
+.purchaseButtonStyle {
+    height: 50px;
+    font-size: 20px;
+}
+
+}
+
+@media only screen and ( min-width: 701px) and ( max-width: 900px){
+.itemContainer {
+    height: 180px;  
+}
+
+.imageContainer {
+    width: 26%;
+
+}
+.titleContainer {
+    font-size: 26px;
+}
+.deleteButton {
+    width: 80px;
+    height: 80px;   
+}
+.buttonContainer {
+    width: 80px;
+}
+.mainTitle {
+    font-size: 55px;   
+}
+.finalContainer {
+    width: 60%;
+    height: 120px;
+    margin: 20px 0px;
+}
+.totalPriceStyle {
+    font-size: 36px;
+}
+
+.purchaseButtonStyle {
+    height: 55px;
+    font-size: 22px;
+}
+
+}
+
+@media only screen and ( min-width: 901px) and ( max-width: 1100px){
+.itemContainer {
+    height: 180px;  
+}
+
+.imageContainer {
+    width: 23%;
+
+}
+.textContainer {
+    width: 75%;
+}
+.titleContainer {
+    font-size: 28px;
+}
+.deleteButton {
+    width: 85px;
+    height: 85px;   
+}
+.buttonContainer {
+    width: 85px;
+}
+.mainTitle {
+    font-size: 65px;   
+}
+.finalContainer {
+    width: 65%;
+    height: 120px;
+    margin: 20px 0px;
+}
+.totalPriceStyle {
+    font-size: 36px;
+}
+
+.purchaseButtonStyle {
+    height: 55px;
+    font-size: 22px;
+}
+
+}
+
+@media only screen and ( min-width: 1101px){
+.itemContainer {
+    height: 230px;  
+}
+
+.imageContainer {
+    width: 18%;
+
+}
+.textContainer {
+    width: 81%;
+}
+.titleContainer {
+    font-size: 30px;
+}
+.deleteButton {
+    width: 90px;
+    height: 90px;   
+}
+.buttonContainer {
+    width: 90px;
+}
+.mainTitle {
+    font-size: 70px;   
+}
+.finalContainer {
+    width: 40%;
+    height: 140px;
+    margin: 20px 0px;
+}
+.totalPriceStyle {
+    font-size: 40px;
+}
+
+.purchaseButtonStyle {
+    height: 65px;
+    font-size: 26px;
+}
+
+}

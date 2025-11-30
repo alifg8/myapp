@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1,
+        "imageSource":"/productImages/1.jpg" ,
+        "title": "socks",
+        "caption": "a beautiful red socks!",
+        "price":499,
+        "rating": 4.5
+        
+    },
+    {
+        "id": 2,
+        "imageSource":"/productImages/2.jpg",
+        "title": "blue hat",
+        "caption": "The best fabric!",
+        "price": 999,
+        "rating": 3.9
+        
+    },
+    {
+        "id": 3,
+        "imageSource":"/productImages/3.jpg",
+        "title": "Green T-shirt",
+        "caption":"",
+        "price": 2449,
+        "rating": 2.7
+    },
+    {
+        "id": 4,
+        "imageSource":"/productImages/4.png",
+        "title": "iphone 16",
+        "caption": "256GB",
+        "price" : 78800,
+        "rating": 5.0
+
+    },
+    {
+        "id": 5,
+        "imageSource":"/productImages/5.png",
+        "title":"victus 16",
+        "caption": "core i7",
+        "price": 150000,
+        "rating": 3.8
+    },
+    {
+        "id": 6,
+        "imageSource":"/productImages/6.jpg",
+        "title": "T13 ANC 2",
+        "caption": "Wireless Headphone",
+        "price": 999,
+        "rating": 4
+    },
+    {
+        "id": 7,
+        "imageSource":"/productImages/7.jpg",
+        "title": "protein whey",
+        "caption": "Chocolate",
+        "price": 3999,
+        "rating": 4.3
+    },
+    {
+        "id": 8,
+        "imageSource":"/productImages/8.jpg",
+        "title": "doobis gainer",
+        "caption": "1kg chocolate",
+        "price": 700,
+        "rating": 5
+    },
+    {
+        "id": 9,
+        "imageSource":"/productImages/9.jpg",
+        "title": "Ceratin",
+        "caption": "300g",
+        "price": 1099,
+        "rating": 2.3
+    },
+    {
+        "id": 10,
+        "imageSource":"/productImages/10.jpg",
+        "title": "ps5 slim",
+        "caption" : "PlayStation 5 Slim Digital",
+        "price" : 45000,
+        "rating": 4.1
+    },
+    {
+        "id": 11,
+        "imageSource":"/productImages/11.jpg",
+        "title": "Xbox x series",
+        "caption": "x series 1TB",
+        "price": 67000,
+        "rating": 3.5
+    },
+    {
+        "id": 12,
+        "imageSource":"/productImages/12.jpg",
+        "title": "razor mouse",
+        "caption": "Basilisk V3 Pro",
+        "price": 21000,
+        "rating": 4.6
+    }
+]
